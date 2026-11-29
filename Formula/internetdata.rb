@@ -2,7 +2,7 @@
 class Internetdata < Formula
   desc "Official CLI for the InternetData API"
   homepage "https://internetdata.io"
-  version "1.11.2"
+  version "2.0.0"
   license "MIT"
 
   on_macos do
@@ -11,23 +11,23 @@ class Internetdata < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/internetdata/cli/releases/download/v1.11.2/internetdata_1.11.2_darwin_arm64.tar.gz"
-      sha256 "b3488171caea63f2080007001abeb1acd75f1e264c133c5236497595f0e708ee"
+      url "https://github.com/internetdata/cli/releases/download/v2.0.0/internetdata_2.0.0_darwin_arm64.tar.gz"
+      sha256 "54a681049e7040bd465395daccae44fdcc198f548142f629840d8a56519fd022"
     end
     on_intel do
-      url "https://github.com/internetdata/cli/releases/download/v1.11.2/internetdata_1.11.2_darwin_amd64.tar.gz"
-      sha256 "dc819a55464fd7acc3316817db173cbe1d6a717364ff3288f9a25c29e1b4bede"
+      url "https://github.com/internetdata/cli/releases/download/v2.0.0/internetdata_2.0.0_darwin_amd64.tar.gz"
+      sha256 "580c298ccc07bc294c0ca57f8ff17f8dff2a2491b1bc87b0737f8116d65f99fa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/internetdata/cli/releases/download/v1.11.2/internetdata_1.11.2_linux_arm64.tar.gz"
-      sha256 "c195e93cd2f5a561f6d348f3aa973c67bb74782c050560a5114aaa492fab9f13"
+      url "https://github.com/internetdata/cli/releases/download/v2.0.0/internetdata_2.0.0_linux_arm64.tar.gz"
+      sha256 "ff49f4fbb63747a54856605b68e6daf60abb035c36f23698199aab7912ce13ad"
     end
     on_intel do
-      url "https://github.com/internetdata/cli/releases/download/v1.11.2/internetdata_1.11.2_linux_amd64.tar.gz"
-      sha256 "6018b16d425a7416f42d62d63c0799e41a29dd3870cfba06125fed82acbb107c"
+      url "https://github.com/internetdata/cli/releases/download/v2.0.0/internetdata_2.0.0_linux_amd64.tar.gz"
+      sha256 "31198ab67626ff4f1e650ba879ef5920bb3f79d479ab3f370fb532d667d76b4e"
     end
   end
 
