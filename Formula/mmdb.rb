@@ -2,7 +2,7 @@
 class Mmdb < Formula
   desc "Read, import, export, diff and verify MMDB files"
   homepage "https://github.com/internetdata/mmdb"
-  version "1.14.0"
+  version "1.14.1"
   license "GPL-3.0-only"
 
   on_macos do
@@ -11,23 +11,23 @@ class Mmdb < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/internetdata/mmdb/releases/download/v1.14.0/mmdb_1.14.0_darwin_arm64.tar.gz"
-      sha256 "b3c47dadc175df058a2de72c7c92ac83ccd71ebab41ff73120bd7301c04bf0f3"
+      url "https://github.com/internetdata/mmdb/releases/download/v1.14.1/mmdb_1.14.1_darwin_arm64.tar.gz"
+      sha256 "85486b05297e1e77f570b93305771107a76acc7801fbd19418adcc3341a2c057"
     end
     on_intel do
-      url "https://github.com/internetdata/mmdb/releases/download/v1.14.0/mmdb_1.14.0_darwin_amd64.tar.gz"
-      sha256 "db92bde2ab513fb202e8c50dfeaefb61fb0ca9b2a13da2b7e4a01443f57182da"
+      url "https://github.com/internetdata/mmdb/releases/download/v1.14.1/mmdb_1.14.1_darwin_amd64.tar.gz"
+      sha256 "77d72b94344cb57be1ce28e330f51a7ae1e588c4bdc2dffe65167bc5392236c4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/internetdata/mmdb/releases/download/v1.14.0/mmdb_1.14.0_linux_arm64.tar.gz"
-      sha256 "155df22fc984dd9fa1da83a85d06c9faca6f0864be6e3b40274f878c2ef5f647"
+      url "https://github.com/internetdata/mmdb/releases/download/v1.14.1/mmdb_1.14.1_linux_arm64.tar.gz"
+      sha256 "4b7887ee24b63800119d0975f858acc4e404d25a29d86f73bfc4af12baed2019"
     end
     on_intel do
-      url "https://github.com/internetdata/mmdb/releases/download/v1.14.0/mmdb_1.14.0_linux_amd64.tar.gz"
-      sha256 "a2410a9e278fe5deef1ad0ec2275d45ba27011c3dff7ace09483792b6cd1da6e"
+      url "https://github.com/internetdata/mmdb/releases/download/v1.14.1/mmdb_1.14.1_linux_amd64.tar.gz"
+      sha256 "a8cd251a92f5665c80f197accc30adea49c1b6ef717ceacedd55049bd3ab2c82"
     end
   end
 
